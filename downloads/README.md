@@ -1,5 +1,5 @@
-# Мои расходы 1.2 — native build
+# Мои расходы 1.3
 
 Прямая ссылка: [expenses.apk](./expenses.apk)
 
-Чистая native-сборка для Android 13. Экран запуска не использует WebView; поддерживаются ручной ввод, категории и сохранение покупок.
+Новый package для Galaxy A22 / Android 13. Native-сборка без WebView. Версия 1.3.
