@@ -1,5 +1,5 @@
-# Мои расходы 1.3
+# Мои расходы 1.4
 
 Прямая ссылка: [expenses.apk](./expenses.apk)
 
-Новый package для Galaxy A22 / Android 13. Native-сборка без WebView. Версия 1.3.
+Java/APK-сборка 1.4: настоящий Java-класс, DX-generated DEX, Android 13 compatible.
